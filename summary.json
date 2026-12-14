@@ -1,0 +1,15 @@
+{
+    "total_students": 500,
+    "total_departments": 5,
+    "average_marks": 60.18639999999999,
+    "highest_average": 87.2,
+    "lowest_average": 33.2,
+    "average_attendance": 79.3888,
+    "grade_distribution": {
+        "E": 174,
+        "D": 166,
+        "C": 77,
+        "F": 77,
+        "B": 6
+    }
+}
