@@ -1,1 +1,1 @@
-# Student-Performance-Analyser
+A Python-based Student Performance Analyzer that uses Pandas, NumPy, Matplotlib, and Exploratory Data Analysis (EDA) to analyze academic performance, attendance patterns, departmental results, subject-wise marks, and identify at-risk students through data-driven insights.
